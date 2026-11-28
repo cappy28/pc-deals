@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-28 13:46",
- "nouvelles": 0,
+ "maj": "2026-11-28 21:46",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -116,6 +116,18 @@
   "Carte mère B650"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
+   "titre": "Carte Graphique Gigabyte GeForce RTX 5070 Windforce OC SFF 12G - 12 Go GDDR7",
+   "prix": 758.68,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
+   "lieu": "Icoza",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-11-28T21:46:29",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/msi-vector-18-hx-ai-18-qhd-ultra-9-275hx-rtx-5070-ti-12-go-ram-32-go-ddr5-ssd-2-to-windows-11-3473270",
@@ -1339,18 +1351,6 @@
    "type": "CPU",
    "vu_le": "2026-10-30T14:21:56",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/gskill-flare-x5-series-low-profile-32go-2x16go-ram-ddr5-6000mhz-cl36-3441609",
-   "titre": "Kit mémoire Ram DDR5 G.Skill Flare X5 Series Low Profile 32 Go (2x16 Go) - 6000MHz, CL36",
-   "prix": 477.0,
-   "url": "https://www.dealabs.com/bons-plans/gskill-flare-x5-series-low-profile-32go-2x16go-ram-ddr5-6000mhz-cl36-3441609",
-   "lieu": "Amazon",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-10-29T21:29:26",
-   "statut": "normal"
   }
  ]
 }
