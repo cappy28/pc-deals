@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-29 10:57",
- "nouvelles": 0,
+ "maj": "2026-11-29 19:37",
+ "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -74,15 +74,15 @@
    "mediane": 650.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3291850553",
-    "titre": "ASUS Prime Radeon RX 9070 XT 16GB GDDR6 White OC Edition Carte Graphique",
-    "prix": 600.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3291850553",
-    "lieu": "Noisy-le-Sec",
+    "ext_id": "3319747007",
+    "titre": "Sapphire Nitro+ RX 9070 XT 16 Go - excellent état - boîte d'origine",
+    "prix": 400.0,
+    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3319747007",
+    "lieu": "Lyon",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-11-26T21:25:36",
-    "statut": "normal"
+    "vu_le": "2026-11-29T19:37:25",
+    "statut": "affaire"
    }
   },
   {
@@ -110,21 +110,45 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/alimentation-pc-modulaire-xpg-pymcore-sfx-850w-cybenetics-platinum-80-gold-atx-31-3465387",
-    "titre": "Alimentation PC modulaire XPG Pymcore SFX 850W Cybenetics Platinum, 80+ Gold, ATX 3.1",
-    "prix": 84.0,
-    "url": "https://www.dealabs.com/bons-plans/alimentation-pc-modulaire-xpg-pymcore-sfx-850w-cybenetics-platinum-80-gold-atx-31-3465387",
-    "lieu": "JoyBuy",
+    "ext_id": "https://www.dealabs.com/bons-plans/cooler-master-mwe-gold-850w-v3-fm-atx31-alimentation-pc-850w-3469416",
+    "titre": "Alimentation PC Cooler Master MWE Gold 850W V3 FM ATX3.1 - 850W",
+    "prix": 85.99,
+    "url": "https://www.dealabs.com/bons-plans/cooler-master-mwe-gold-850w-v3-fm-atx31-alimentation-pc-850w-3469416",
+    "lieu": "Cdiscount",
     "composant": "Alim 850W Gold",
     "type": "Alimentation",
-    "vu_le": "2026-11-22T19:17:06",
+    "vu_le": "2026-11-26T03:23:24",
     "statut": "affaire"
    }
   }
  ],
- "total": 1647.97,
+ "total": 1449.96,
  "manquants": [],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/deal-decouverte-gmktec-neo-x1-pro-gaming-pc-ryzen-9-9955hx3d-rtx-5070-32gb-ddr5-2tb-ssd-3474584",
+   "titre": "[Prime] Mini PC GMKtec Neo-X1 Pro - Ryzen 9 9955HX3D, RTX 5070, 32Go DDR5, 2To SSD (Vendeur tiers)",
+   "prix": 2782.51,
+   "url": "https://www.dealabs.com/bons-plans/deal-decouverte-gmktec-neo-x1-pro-gaming-pc-ryzen-9-9955hx3d-rtx-5070-32gb-ddr5-2tb-ssd-3474584",
+   "lieu": "Amazon",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-11-29T19:37:25",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3319747007",
+   "titre": "Sapphire Nitro+ RX 9070 XT 16 Go - excellent état - boîte d'origine",
+   "prix": 400.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3319747007",
+   "lieu": "Lyon",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-11-29T19:37:25",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
@@ -1384,18 +1408,6 @@
    "type": "GPU",
    "vu_le": "2026-10-30T19:45:21",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/via-paypal-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-jusqua-5-ghz-96-mo-cache-3d-v-cache-socket-am5-sans-ventilateur-3441384",
-   "titre": "[Via PayPal] Processeur AMD Ryzen 7 7800X3D - 8 Cœurs / 16 Threads, jusqu’à 5 GHz, 96 Mo Cache 3D V-Cache, Socket AM5, sans ventilateur",
-   "prix": 180.24,
-   "url": "https://www.dealabs.com/bons-plans/via-paypal-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-jusqua-5-ghz-96-mo-cache-3d-v-cache-socket-am5-sans-ventilateur-3441384",
-   "lieu": "AliExpress",
-   "composant": "Ryzen 7 7800X3D",
-   "type": "CPU",
-   "vu_le": "2026-10-30T14:21:56",
-   "statut": "affaire"
   }
  ]
 }
