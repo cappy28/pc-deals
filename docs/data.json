@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-28 21:46",
- "nouvelles": 1,
+ "maj": "2026-11-29 02:54",
+ "nouvelles": 3,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -36,7 +36,18 @@
    "type": "Carte mère",
    "prix_max": 120,
    "mediane": null,
-   "meilleure": null
+   "meilleure": {
+    "source": "dealabs",
+    "ext_id": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
+    "titre": "Carte mère Asus TUF Gaming B650-PLUS AM5",
+    "prix": 105.89,
+    "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
+    "lieu": "Amazon.de",
+    "composant": "Carte mère B650",
+    "type": "Carte mère",
+    "vu_le": "2026-11-29T02:54:22",
+    "statut": "affaire"
+   }
   },
   {
    "nom": "DDR5 32 Go",
@@ -111,11 +122,45 @@
    }
   }
  ],
- "total": 1542.0800000000002,
- "manquants": [
-  "Carte mère B650"
- ],
+ "total": 1647.97,
+ "manquants": [],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
+   "titre": "Carte mère Asus TUF Gaming B650-PLUS AM5",
+   "prix": 105.89,
+   "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
+   "lieu": "Amazon.de",
+   "composant": "Carte mère B650",
+   "type": "Carte mère",
+   "vu_le": "2026-11-29T02:54:22",
+   "statut": "affaire"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/patriot-viper-venom-ddr5-32-go-2-x-16-go-6000-mts-3474147",
+   "titre": "Kit mémoire Ram DDR5 Patriot Viper Venom 32 Go (2 x 16 Go) - 6000 MT/s CL30 (vendeur tiers)",
+   "prix": 520.91,
+   "url": "https://www.dealabs.com/bons-plans/patriot-viper-venom-ddr5-32-go-2-x-16-go-6000-mts-3474147",
+   "lieu": "Amazon",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-11-29T02:54:22",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
+   "titre": "Ram Patriot 32 Go DDR5-6000 CL36 (2x 16 Go)",
+   "prix": 499.0,
+   "url": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
+   "lieu": "Alternate",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-11-29T02:54:22",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
