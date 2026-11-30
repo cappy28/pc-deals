@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-30 02:09",
- "nouvelles": 3,
+ "maj": "2026-11-30 11:20",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -125,6 +125,18 @@
  "total": 1449.96,
  "manquants": [],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
+   "titre": "SSD interne Samsung 990 EVO Plus - M.2 NVMe PCIe 4.0 x4 / 5.0 x2, 2To, jusqu’à 7250/6300 Mo/s",
+   "prix": 274.99,
+   "url": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
+   "lieu": "Cdiscount",
+   "composant": "SSD NVMe 2 To",
+   "type": "SSD",
+   "vu_le": "2026-11-30T11:20:41",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
