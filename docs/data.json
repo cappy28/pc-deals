@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-30 11:20",
- "nouvelles": 1,
+ "maj": "2026-12-01 00:34",
+ "nouvelles": 3,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -71,7 +71,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 649.5,
+   "mediane": 650.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3319747007",
@@ -125,6 +125,42 @@
  "total": 1449.96,
  "manquants": [],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/gskill-trident-z5-neo-rgb-32-go-ddr5-6000-2x-16-go-memoire-vive-3475599",
+   "titre": "Kit de Ram G.Skill Trident Z5 NEO RGB 32 Go DDR5-6000 - 2x 16 Go",
+   "prix": 599.0,
+   "url": "https://www.dealabs.com/bons-plans/gskill-trident-z5-neo-rgb-32-go-ddr5-6000-2x-16-go-memoire-vive-3475599",
+   "lieu": "Alternate",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-01T00:34:18",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
+   "titre": "Carte graphique MSI Nvidia GeForce RTX 5070",
+   "prix": 899.99,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
+   "lieu": "Fnac",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-12-01T00:34:18",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3320734131",
+   "titre": "Carte graphique Asus Radeon RX 9070 XT",
+   "prix": 770.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3320734131",
+   "lieu": "Courbevoie",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-01T00:34:18",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
@@ -1395,42 +1431,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-01T02:56:00",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3298577580",
-   "titre": "Sapphire Pulse AMD Radeon RX 9070 XT",
-   "prix": 450.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3298577580",
-   "lieu": "Bonnefond",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-10-31T20:28:31",
-   "statut": "affaire"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3299033670",
-   "titre": "Rx 9070 xt XFX mercury OC",
-   "prix": 700.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3299033670",
-   "lieu": "Colombes",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-10-31T16:08:44",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3298005619",
-   "titre": "Carte graphique hp omen rtx 4070 super 12Go",
-   "prix": 650.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3298005619",
-   "lieu": "Chilly-Mazarin",
-   "composant": "RTX 4070 Super",
-   "type": "GPU",
-   "vu_le": "2026-10-31T16:08:44",
    "statut": "normal"
   }
  ]
