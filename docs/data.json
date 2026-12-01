@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01 00:34",
+ "maj": "2026-12-01 15:48",
  "nouvelles": 3,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -71,7 +71,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 650.0,
+   "mediane": 649.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3319747007",
@@ -125,6 +125,42 @@
  "total": 1449.96,
  "manquants": [],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-9070xt-16gb-mercury-oc-rgb-black-3475955",
+   "titre": "Carte Graphique XFX Radeon 9070 XT 16 Go Mercury OC RGB Black (market2go.it)",
+   "prix": 898.64,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-9070xt-16gb-mercury-oc-rgb-black-3475955",
+   "lieu": "Neuf (promo)",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-01T15:48:57",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-asrock-rx9070-xt-16gb-challenger-3475938",
+   "titre": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it)",
+   "prix": 871.26,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-asrock-rx9070-xt-16gb-challenger-3475938",
+   "lieu": "Neuf (promo)",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-01T15:48:57",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3321450665",
+   "titre": "AMD Radeon RX 9070 XT 16 Go Red Devil Spectral White",
+   "prix": 410.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3321450665",
+   "lieu": "Lavaveix-les-Mines",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-01T15:48:57",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/gskill-trident-z5-neo-rgb-32-go-ddr5-6000-2x-16-go-memoire-vive-3475599",
@@ -1419,18 +1455,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-01T16:51:27",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3299288666",
-   "titre": "PowerColor Hellhound AMD Radeon RX 9070 XT 16GB OC",
-   "prix": 700.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3299288666",
-   "lieu": "Alfortville",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-01T02:56:00",
    "statut": "normal"
   }
  ]
