@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-02 13:57",
- "nouvelles": 1,
+ "maj": "2026-12-03 16:45",
+ "nouvelles": 3,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -20,14 +20,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3469406",
-    "titre": "Processeur AMD Ryzen 7 7800X3D - 8 cœurs 16 threads R7 7800X3D CPU 4,2 GHz 5 nm 96 Mo 120 W Zen4 DDR5 5200 MHz Socket AM5 CPU",
-    "prix": 215.1,
-    "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3469406",
+    "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
+    "titre": "Processeur AMD Ryzen 7 7800X3D",
+    "prix": 220.49,
+    "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
     "lieu": "AliExpress",
     "composant": "Ryzen 7 7800X3D",
     "type": "CPU",
-    "vu_le": "2026-11-26T03:23:24",
+    "vu_le": "2026-11-30T02:09:32",
     "statut": "affaire"
    }
   },
@@ -56,14 +56,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/vengeance-rgb-32go-2x16go-ddr5-6000mhz-blanc-cl36-3469253",
-    "titre": "Mémoire RAM Vengeance RGB - 32Go, 2x16Go, DDR5, 6000Mhz, Blanc, CL36",
-    "prix": 459.99,
-    "url": "https://www.dealabs.com/bons-plans/vengeance-rgb-32go-2x16go-ddr5-6000mhz-blanc-cl36-3469253",
-    "lieu": "Cybertek",
+    "ext_id": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
+    "titre": "Ram Patriot 32 Go DDR5-6000 CL36 (2x 16 Go)",
+    "prix": 499.0,
+    "url": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
+    "lieu": "Alternate",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-11-25T20:07:39",
+    "vu_le": "2026-11-29T02:54:22",
     "statut": "normal"
    }
   },
@@ -71,7 +71,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 639.5,
+   "mediane": 649.5,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3319747007",
@@ -108,23 +108,50 @@
    "type": "Alimentation",
    "prix_max": 90,
    "mediane": null,
-   "meilleure": {
-    "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/cooler-master-mwe-gold-850w-v3-fm-atx31-alimentation-pc-850w-3469416",
-    "titre": "Alimentation PC Cooler Master MWE Gold 850W V3 FM ATX3.1 - 850W",
-    "prix": 85.99,
-    "url": "https://www.dealabs.com/bons-plans/cooler-master-mwe-gold-850w-v3-fm-atx31-alimentation-pc-850w-3469416",
-    "lieu": "Cdiscount",
-    "composant": "Alim 850W Gold",
-    "type": "Alimentation",
-    "vu_le": "2026-11-26T03:23:24",
-    "statut": "affaire"
-   }
+   "meilleure": null
   }
  ],
- "total": 1449.96,
- "manquants": [],
+ "total": 1408.3700000000001,
+ "manquants": [
+  "Alim 850W Gold"
+ ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
+   "titre": "Carte graphique XFX Swift AMD Radeon RX 9070XT - Gaming Fan, White, Triple Edition with 16GB GDDR6 (vendeur tiers)",
+   "prix": 1007.39,
+   "url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
+   "lieu": "Amazon.de",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-03T16:45:24",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/9070-xt-xfx-swift-white-3477868",
+   "titre": "Carte graphique XFX Swift 9070 XT, blanche",
+   "prix": 914.74,
+   "url": "https://www.dealabs.com/bons-plans/9070-xt-xfx-swift-white-3477868",
+   "lieu": "Amazon.it",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-03T16:45:24",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-pure-radeon-rx-9070-xt-gaming-oc-16-go-3477607",
+   "titre": "Carte graphique Sapphire Pure Radeon RX 9070 XT GAMING OC 16 Go",
+   "prix": 889.0,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-pure-radeon-rx-9070-xt-gaming-oc-16-go-3477607",
+   "lieu": "Grosbill",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-03T16:45:24",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/ram-ddr5-32go-3476934",
@@ -651,7 +678,7 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-21T18:54:04",
-   "statut": "affaire"
+   "statut": "suspect"
   },
   {
    "source": "dealabs",
@@ -1335,42 +1362,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-03T20:12:26",
-   "statut": "affaire"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3301416515",
-   "titre": "Rx9070xt gaming oc",
-   "prix": 600.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3301416515",
-   "lieu": "Allerey-sur-Saône",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-03T12:41:09",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3301082652",
-   "titre": "Rx 9070 xt Hellhound",
-   "prix": 470.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3301082652",
-   "lieu": "Le Donzeil",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-02T23:26:03",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/alimentation-pc-seasonic-atx-850w-80-gold-core-gc-850-noir-3444146",
-   "titre": "Alimentation PC Seasonic Core GC-850 - ATX, 850W, 80+ Gold, Noir",
-   "prix": 83.99,
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-seasonic-atx-850w-80-gold-core-gc-850-noir-3444146",
-   "lieu": "Grosbill",
-   "composant": "Alim 850W Gold",
-   "type": "Alimentation",
-   "vu_le": "2026-11-02T14:12:00",
    "statut": "affaire"
   }
  ]
