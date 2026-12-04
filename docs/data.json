@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-03 16:45",
- "nouvelles": 3,
+ "maj": "2026-12-04 09:53",
+ "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -71,7 +71,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 649.5,
+   "mediane": 650.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3319747007",
@@ -92,14 +92,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/disque-ssd-interne-netac-m2-nvme-pcie-gen4x4-2to-3471050",
-    "titre": "Disque SSD interne Netac M.2 NVMe PCIe Gen4x4 2To",
-    "prix": 182.99,
-    "url": "https://www.dealabs.com/bons-plans/disque-ssd-interne-netac-m2-nvme-pcie-gen4x4-2to-3471050",
-    "lieu": "AliExpress",
+    "ext_id": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
+    "titre": "SSD interne Samsung 990 EVO Plus - M.2 NVMe PCIe 4.0 x4 / 5.0 x2, 2To, jusqu’à 7250/6300 Mo/s",
+    "prix": 274.99,
+    "url": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
+    "lieu": "Cdiscount",
     "composant": "SSD NVMe 2 To",
     "type": "SSD",
-    "vu_le": "2026-11-27T04:06:41",
+    "vu_le": "2026-11-30T11:20:41",
     "statut": "normal"
    }
   },
@@ -111,11 +111,35 @@
    "meilleure": null
   }
  ],
- "total": 1408.3700000000001,
+ "total": 1500.3700000000001,
  "manquants": [
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/rx9070xt-sapphire-pulse-3478226",
+   "titre": "Carte Graphique AMD Radeon RX 9070 XT Sapphire Pulse 16 Go",
+   "prix": 1007.4,
+   "url": "https://www.dealabs.com/bons-plans/rx9070xt-sapphire-pulse-3478226",
+   "lieu": "Amazon.de",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-04T09:53:24",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/lexar-ares-pro-ssd-2to-m2-2280-pcie-gen5-nvme-ssd-jusqua-14-000-mos-en-lecture-3478099",
+   "titre": "SSD NVMe Lexar Ares Pro - 2To, M.2 2280 PCIe Gen5 Jusqu'à 14 000 Mo/s en Lecture (Vendeur Tiers)",
+   "prix": 409.99,
+   "url": "https://www.dealabs.com/bons-plans/lexar-ares-pro-ssd-2to-m2-2280-pcie-gen5-nvme-ssd-jusqua-14-000-mos-en-lecture-3478099",
+   "lieu": "Amazon",
+   "composant": "SSD NVMe 2 To",
+   "type": "SSD",
+   "vu_le": "2026-12-04T09:53:24",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-gaming-fan-white-triple-edition-with-16gb-gddr6-3477903",
@@ -1315,54 +1339,6 @@
    "type": "GPU",
    "vu_le": "2026-11-04T16:12:24",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/crucial-pro-ram-ddr5-32go-kit-2x16go-6000mhz-cl36-overclocking-gaming-intel-xmp-30-amd-expo-pc-memoire-noir-cp2k16g60c36u5b-3445489",
-   "titre": "Mémoire RAM Crucial Pro RAM DDR5 32 Go Kit (2x16Go) 6000MHz CL36, Overclocking Gaming, Intel XMP 3.0 / AMD Expo, PC Mémoire, Noir",
-   "prix": 499.99,
-   "url": "https://www.dealabs.com/bons-plans/crucial-pro-ram-ddr5-32go-kit-2x16go-6000mhz-cl36-overclocking-gaming-intel-xmp-30-amd-expo-pc-memoire-noir-cp2k16g60c36u5b-3445489",
-   "lieu": "Amazon",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-03T20:12:26",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-redmi-pad-2-97-4-go-128-go-ecran-97-2k-120-hz-batterie-7600-mah-3445295",
-   "titre": "Tablette 9,7\" Xiaomi Redmi Pad 2 - 4 Go / 128 Go, 2K, 120 Hz, Batterie 7600 mAh (vendeur tiers)",
-   "prix": 144.99,
-   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-xiaomi-redmi-pad-2-97-4-go-128-go-ecran-97-2k-120-hz-batterie-7600-mah-3445295",
-   "lieu": "Cdiscount",
-   "composant": "Ryzen 5 7600",
-   "type": "CPU",
-   "vu_le": "2026-11-03T20:12:26",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3301809622",
-   "titre": "Radeon RX 9070 XT ASRock Steel Legend 16Gо",
-   "prix": 450.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3301809622",
-   "lieu": "Rilhac-Xaintrie",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-03T20:12:26",
-   "statut": "affaire"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3301531387",
-   "titre": "RX 9070 XT Steel Legend 16Go",
-   "prix": 420.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3301531387",
-   "lieu": "Soursac",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-03T20:12:26",
-   "statut": "affaire"
   }
  ]
 }
