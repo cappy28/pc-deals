@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-04 09:53",
- "nouvelles": 2,
+ "maj": "2026-12-04 18:46",
+ "nouvelles": 4,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -20,14 +20,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
-    "titre": "Processeur AMD Ryzen 7 7800X3D",
-    "prix": 220.49,
-    "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
+    "ext_id": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
+    "titre": "[Via Scalapay] Processeur AMD Ryzen 7 7800X3D - 8 cœurs / 16 threads, 4.2 / 5.0 GHz, 96 Mo 3D V-Cache, socket AM5, sans ventirad",
+    "prix": 197.43,
+    "url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
     "lieu": "AliExpress",
     "composant": "Ryzen 7 7800X3D",
     "type": "CPU",
-    "vu_le": "2026-11-30T02:09:32",
+    "vu_le": "2026-12-04T18:46:34",
     "statut": "affaire"
    }
   },
@@ -111,11 +111,59 @@
    "meilleure": null
   }
  ],
- "total": 1500.3700000000001,
+ "total": 1477.31,
  "manquants": [
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/asrock-carte-graphique-radeon-rx-9070-xt-rx9070xt-cl-16-go-gddr6-3478665",
+   "titre": "Carte graphique Asrock Radeon RX 9070 XT - RX9070XT CL, 16 Go GDDR6",
+   "prix": 974.99,
+   "url": "https://www.dealabs.com/bons-plans/asrock-carte-graphique-radeon-rx-9070-xt-rx9070xt-cl-16-go-gddr6-3478665",
+   "lieu": "Cdiscount",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-04T18:46:34",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-96-mo-3d-v-cache-2e-gen-socket-am5-version-tray-sans-ventirad-3478602",
+   "titre": "[Via Scalapay] Processeur AMD Ryzen 7 9800X3D - 8 cœurs / 16 threads, 96 Mo 3D V-Cache 2e gen, socket AM5, version tray sans ventirad",
+   "prix": 294.19,
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-96-mo-3d-v-cache-2e-gen-socket-am5-version-tray-sans-ventirad-3478602",
+   "lieu": "AliExpress",
+   "composant": "Ryzen 7 9800X3D",
+   "type": "CPU",
+   "vu_le": "2026-12-04T18:46:34",
+   "statut": "affaire"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
+   "titre": "[Via Scalapay] Processeur AMD Ryzen 7 7800X3D - 8 cœurs / 16 threads, 4.2 / 5.0 GHz, 96 Mo 3D V-Cache, socket AM5, sans ventirad",
+   "prix": 197.43,
+   "url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
+   "lieu": "AliExpress",
+   "composant": "Ryzen 7 7800X3D",
+   "type": "CPU",
+   "vu_le": "2026-12-04T18:46:34",
+   "statut": "affaire"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3323367745",
+   "titre": "Saphir Nitro+ RX 9070 XT",
+   "prix": 550.0,
+   "url": "https://www.leboncoin.fr/ad/ordinateurs/3323367745",
+   "lieu": "Longuevillette",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-04T18:46:34",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/rx9070xt-sapphire-pulse-3478226",
@@ -1326,18 +1374,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-04T22:26:37",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-swift-amd-radeon-rx-9070xt-16gb-gddr6-3446130",
-   "titre": "Carte Graphique XFX Swift AMD Radeon RX 9070 XT - 16 Go GDDR6",
-   "prix": 847.92,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-swift-amd-radeon-rx-9070xt-16gb-gddr6-3446130",
-   "lieu": "Amazon.es",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-04T16:12:24",
    "statut": "normal"
   }
  ]
