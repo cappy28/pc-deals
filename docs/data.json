@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-05 09:50",
- "nouvelles": 0,
+ "maj": "2026-12-05 18:48",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -71,7 +71,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 649.0,
+   "mediane": 625.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3319747007",
@@ -116,6 +116,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "leboncoin",
+   "ext_id": "3323566154",
+   "titre": "Rx 9070 Xt",
+   "prix": 425.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3323566154",
+   "lieu": "Saint-Yrieix-les-Bois",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-05T18:48:35",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/asrock-carte-graphique-radeon-rx-9070-xt-rx9070xt-cl-16-go-gddr6-3478665",
@@ -750,7 +762,7 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-21T18:54:04",
-   "statut": "suspect"
+   "statut": "affaire"
   },
   {
    "source": "dealabs",
@@ -1290,42 +1302,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-06T04:34:08",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3302879019",
-   "titre": "Rx 9070 xt gigabyte gaming oc ice 16go",
-   "prix": 699.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3302879019",
-   "lieu": "Saint-Sauveur-le-Vicomte",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-05T18:34:15",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3302845425",
-   "titre": "ASRock RX 9070 XT Steel Legend 16 G",
-   "prix": 649.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3302845425",
-   "lieu": "Vaudrivillers",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-05T18:34:15",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/tablette-97-xiaomi-redmi-pad-2-2k-120hz-snapdragon-6s-gen2-ram-4-go-64-go-7600mah-etui-de-protection-odr-de-30eur-vendeur-darty-3446766",
-   "titre": "Tablette 9.7\" Xiaomi Redmi Pad 2 - 2K 120Hz, Snapdragon 6s Gen2, RAM 4 Go, 64 Go, 7600mAh + Étui de protection (ODR de 30€ - Vendeur Darty)",
-   "prix": 159.99,
-   "url": "https://www.dealabs.com/bons-plans/tablette-97-xiaomi-redmi-pad-2-2k-120hz-snapdragon-6s-gen2-ram-4-go-64-go-7600mah-etui-de-protection-odr-de-30eur-vendeur-darty-3446766",
-   "lieu": "Cdiscount",
-   "composant": "Ryzen 5 7600",
-   "type": "CPU",
-   "vu_le": "2026-11-05T10:05:38",
    "statut": "normal"
   }
  ]
