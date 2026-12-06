@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06 00:53",
+ "maj": "2026-12-06 07:16",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -36,18 +36,7 @@
    "type": "Carte mère",
    "prix_max": 120,
    "mediane": null,
-   "meilleure": {
-    "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
-    "titre": "Carte mère Asus TUF Gaming B650-PLUS AM5",
-    "prix": 105.89,
-    "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
-    "lieu": "Amazon.de",
-    "composant": "Carte mère B650",
-    "type": "Carte mère",
-    "vu_le": "2026-11-29T02:54:22",
-    "statut": "affaire"
-   }
+   "meilleure": null
   },
   {
    "nom": "DDR5 32 Go",
@@ -56,14 +45,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
-    "titre": "Ram Patriot 32 Go DDR5-6000 CL36 (2x 16 Go)",
-    "prix": 499.0,
-    "url": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
+    "ext_id": "https://www.dealabs.com/bons-plans/geil-spear-v-32-go-ddr5-6000-2x-16-go-memoire-vive-3474823",
+    "titre": "Mémoire vive GeIL Spear V 32 Go DDR5-6000 (2x 16 Go)",
+    "prix": 509.0,
+    "url": "https://www.dealabs.com/bons-plans/geil-spear-v-32-go-ddr5-6000-2x-16-go-memoire-vive-3474823",
     "lieu": "Alternate",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-11-29T02:54:22",
+    "vu_le": "2026-11-30T02:09:32",
     "statut": "normal"
    }
   },
@@ -71,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 625.0,
+   "mediane": 620.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3319747007",
@@ -111,8 +100,9 @@
    "meilleure": null
   }
  ],
- "total": 1477.31,
+ "total": 1381.42,
  "manquants": [
+  "Carte mère B650",
   "Alim 850W Gold"
  ],
  "offres": [
@@ -1290,18 +1280,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-06T12:52:56",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3302931576",
-   "titre": "RX 9070 XT ASRock (achetée le 13/08/2026)",
-   "prix": 770.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3302931576",
-   "lieu": "L'Huisserie",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-06T04:34:08",
    "statut": "normal"
   }
  ]
