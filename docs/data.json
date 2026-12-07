@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-06 23:40",
+ "maj": "2026-12-07 05:03",
  "nouvelles": 0,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -45,14 +45,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/geil-spear-v-32-go-ddr5-6000-2x-16-go-memoire-vive-3474823",
-    "titre": "Mémoire vive GeIL Spear V 32 Go DDR5-6000 (2x 16 Go)",
-    "prix": 509.0,
-    "url": "https://www.dealabs.com/bons-plans/geil-spear-v-32-go-ddr5-6000-2x-16-go-memoire-vive-3474823",
-    "lieu": "Alternate",
+    "ext_id": "https://www.dealabs.com/bons-plans/ram-ddr5-32go-3476934",
+    "titre": "Kit de Ram AGI Storage UD858, RGB DDR5 UDIMM 6400MHz Black for Intel XMP AMD Expo - 32 Go (Vendeur tiers)",
+    "prix": 523.19,
+    "url": "https://www.dealabs.com/bons-plans/ram-ddr5-32go-3476934",
+    "lieu": "Amazon",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-11-30T02:09:32",
+    "vu_le": "2026-12-02T13:57:02",
     "statut": "normal"
    }
   },
@@ -100,7 +100,7 @@
    "meilleure": null
   }
  ],
- "total": 1391.42,
+ "total": 1405.6100000000001,
  "manquants": [
   "Carte mère B650",
   "Alim 850W Gold"
@@ -1245,18 +1245,6 @@
    "type": "GPU",
    "vu_le": "2026-11-07T12:39:02",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/mini-pc-aoostar-maco-sans-ssd-ryzen-ai-9-hx-470-890m-ram-32-go-lpddr5x-8000-oculink-2x-25-gbe-wifi-7-bt53-cle-w11-pro-fournie-3448060",
-   "titre": "Mini PC Aoostar Maco sans SSD - Ryzen AI 9 HX 470, 890M, RAM 32 Go LPDDR5X-8000, Oculink, 2x 2,5 GbE, Wifi 7 & BT5.3, clé W11 Pro fournie",
-   "prix": 948.26,
-   "url": "https://www.dealabs.com/bons-plans/mini-pc-aoostar-maco-sans-ssd-ryzen-ai-9-hx-470-890m-ram-32-go-lpddr5x-8000-oculink-2x-25-gbe-wifi-7-bt53-cle-w11-pro-fournie-3448060",
-   "lieu": "Banggood",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-07T00:43:18",
-   "statut": "normal"
   }
  ]
 }
