@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08 05:56",
+ "maj": "2026-12-08 17:24",
  "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -63,14 +63,14 @@
    "mediane": 610.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3321450665",
-    "titre": "AMD Radeon RX 9070 XT 16 Go Red Devil Spectral White",
-    "prix": 410.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3321450665",
-    "lieu": "Lavaveix-les-Mines",
+    "ext_id": "3323566154",
+    "titre": "Rx 9070 Xt",
+    "prix": 425.0,
+    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3323566154",
+    "lieu": "Saint-Yrieix-les-Bois",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-12-01T15:48:57",
+    "vu_le": "2026-12-05T18:48:35",
     "statut": "affaire"
    }
   },
@@ -100,12 +100,36 @@
    "meilleure": null
   }
  ],
- "total": 1324.92,
+ "total": 1339.92,
  "manquants": [
   "Carte mère B650",
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "leboncoin",
+   "ext_id": "3325830092",
+   "titre": "Asus tuf rx 9070 xt o16g",
+   "prix": 750.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3325830092",
+   "lieu": "Soissons",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-08T17:24:17",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3325819233",
+   "titre": "AMD RX 9070XT Nitro +",
+   "prix": 540.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3325819233",
+   "lieu": "Sail-les-Bains",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-08T17:24:17",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-mercury-amd-radeon-rx-9070-xt-oc-gaming-edition-16-go-gddr6-3480746",
@@ -1185,18 +1209,6 @@
    "type": "RAM",
    "vu_le": "2026-11-09T03:53:45",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/processeur-amd-9800x3d-3448873",
-   "titre": "Processeur AMD 9800X3D",
-   "prix": 389.0,
-   "url": "https://www.dealabs.com/bons-plans/processeur-amd-9800x3d-3448873",
-   "lieu": "Amazon",
-   "composant": "Ryzen 7 9800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-08T15:49:51",
-   "statut": "affaire"
   }
  ]
 }
