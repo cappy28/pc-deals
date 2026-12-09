@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-09 03:01",
- "nouvelles": 0,
+ "maj": "2026-12-09 16:17",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -106,6 +106,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/rtx-5070-3481918",
+   "titre": "Carte graphique INNO3D GeForce RTX 5070 Twin X2",
+   "prix": 879.0,
+   "url": "https://www.dealabs.com/bons-plans/rtx-5070-3481918",
+   "lieu": "Alternate",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-12-09T16:17:56",
+   "statut": "normal"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3325830092",
@@ -1172,42 +1184,6 @@
    "composant": "DDR5 32 Go",
    "type": "RAM",
    "vu_le": "2026-11-09T22:24:17",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3302839592",
-   "titre": "Carte graphique ASUS TUF Gaming Radeon RX 9070 XT OC Edition 16GB neuve",
-   "prix": 630.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3302839592",
-   "lieu": "Festieux",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-09T11:59:43",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3305395178",
-   "titre": "Gigabyte Radeon RX 9070 XT Gaming OC 16G - 16 Go - Boîte",
-   "prix": 435.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3305395178",
-   "lieu": "Ahun",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-09T11:59:43",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/memoire-ram-forgeon-cyclone-pro-rgb-32go-2x16go-ddr5-6000mhz-cl36-intel-xmp-amd-expo-noir-3449400",
-   "titre": "Kit de RAM Forgeon Cyclone PRO RGB - 32Go (2x16Go), DDR5, 6000MHz, CL36 Intel XMP AMD EXPO Noir",
-   "prix": 389.99,
-   "url": "https://www.dealabs.com/bons-plans/memoire-ram-forgeon-cyclone-pro-rgb-32go-2x16go-ddr5-6000mhz-cl36-intel-xmp-amd-expo-noir-3449400",
-   "lieu": "PcComponentes",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-09T03:53:45",
    "statut": "normal"
   }
  ]
