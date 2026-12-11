@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-10 23:05",
- "nouvelles": 0,
+ "maj": "2026-12-11 12:42",
+ "nouvelles": 4,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -60,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 610.0,
+   "mediane": 620.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3323566154",
@@ -79,18 +79,7 @@
    "type": "SSD",
    "prix_max": 120,
    "mediane": null,
-   "meilleure": {
-    "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/lexar-ares-pro-ssd-2to-m2-2280-pcie-gen5-nvme-ssd-jusqua-14-000-mos-en-lecture-3478099",
-    "titre": "SSD NVMe Lexar Ares Pro - 2To, M.2 2280 PCIe Gen5 Jusqu'à 14 000 Mo/s en Lecture (Vendeur Tiers)",
-    "prix": 409.99,
-    "url": "https://www.dealabs.com/bons-plans/lexar-ares-pro-ssd-2to-m2-2280-pcie-gen5-nvme-ssd-jusqua-14-000-mos-en-lecture-3478099",
-    "lieu": "Amazon",
-    "composant": "SSD NVMe 2 To",
-    "type": "SSD",
-    "vu_le": "2026-12-04T09:53:24",
-    "statut": "normal"
-   }
+   "meilleure": null
   },
   {
    "nom": "Alim 850W Gold",
@@ -100,12 +89,61 @@
    "meilleure": null
   }
  ],
- "total": 1339.92,
+ "total": 929.9300000000001,
  "manquants": [
   "Carte mère B650",
+  "SSD NVMe 2 To",
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/amazon-it-ram-ddr5-corsair-vengeance-rs-32-go-2-x-16-go-via-bon-de-reduction-de-10-a-cocher-3483575",
+   "titre": "Barette Mémoire RAM DDR5 Corsair Vengeance RS 32 - Go 2 x 16 Go (via coupon)",
+   "prix": 485.99,
+   "url": "https://www.dealabs.com/bons-plans/amazon-it-ram-ddr5-corsair-vengeance-rs-32-go-2-x-16-go-via-bon-de-reduction-de-10-a-cocher-3483575?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amazon-it-ram-ddr5-corsair-vengeance-rs-32-go-2-x-16-go-via-bon-de-reduction-de-10-a-cocher-3483575",
+   "lieu": "Amazon.it",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-11T12:42:05",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/inno3d-geforce-rtx-5070-twin-x2-oc-carte-graphique-3483342",
+   "titre": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2 OC",
+   "prix": 899.0,
+   "url": "https://www.dealabs.com/bons-plans/inno3d-geforce-rtx-5070-twin-x2-oc-carte-graphique-3483342?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=inno3d-geforce-rtx-5070-twin-x2-oc-carte-graphique-3483342",
+   "lieu": "Alternate",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-12-11T12:42:05",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/rtx-5070-3483341",
+   "titre": "Carte Graphique Inno3D GeForce RTX 5070 Twin X2",
+   "prix": 879.0,
+   "url": "https://www.dealabs.com/bons-plans/rtx-5070-3483341?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=rtx-5070-3483341",
+   "lieu": "Alternate",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-12-11T12:42:05",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3317918245",
+   "titre": "Pack upgrade gaming – core ultra 7 265k + asus tuf wifi 7 => Échange possible contre 9800X3d et carte Micro ATX avec WiFi 7",
+   "prix": 500.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3317918245",
+   "lieu": "Menucourt",
+   "composant": "Ryzen 7 9800X3D",
+   "type": "CPU",
+   "vu_le": "2026-12-11T12:42:05",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/rtx-5070-3481918",
@@ -1089,42 +1127,6 @@
    "type": "CPU",
    "vu_le": "2026-11-11T16:04:01",
    "statut": "affaire"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3306677782",
-   "titre": "SAPPHIRE Nitro+ Radeon RX 9070 XT 16 Go – Excellent état",
-   "prix": 415.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3306677782",
-   "lieu": "Lavaur",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-11T07:59:22",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/via-paypal-tray-processeur-amd-ryzen-7-7800x3d-3451656",
-   "titre": "Processeur AMD Ryzen 7 7800X3D - Tray (via Paypal)",
-   "prix": 180.33,
-   "url": "https://www.dealabs.com/bons-plans/via-paypal-tray-processeur-amd-ryzen-7-7800x3d-3451656",
-   "lieu": "AliExpress",
-   "composant": "Ryzen 7 7800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-11T01:27:53",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7800x3d-box-am5-8c16t-96-mo-3d-v-cache-3451630",
-   "titre": "Processeur AMD Ryzen 7 7800X3D (Box, AM5, 8C/16T, 96 Mo 3D V-Cache)",
-   "prix": 319.99,
-   "url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7800x3d-box-am5-8c16t-96-mo-3d-v-cache-3451630",
-   "lieu": "Grosbill",
-   "composant": "Ryzen 7 7800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-11T01:27:53",
-   "statut": "normal"
   }
  ]
 }
