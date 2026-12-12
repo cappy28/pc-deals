@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12 06:20",
+ "maj": "2026-12-12 21:58",
  "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -49,17 +49,17 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 635.0,
+   "mediane": 620.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3323566154",
-    "titre": "Rx 9070 Xt",
-    "prix": 425.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3323566154",
-    "lieu": "Saint-Yrieix-les-Bois",
+    "ext_id": "3325819233",
+    "titre": "AMD RX 9070XT Nitro +",
+    "prix": 540.0,
+    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3325819233",
+    "lieu": "Sail-les-Bains",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-12-05T18:48:35",
+    "vu_le": "2026-12-08T17:24:17",
     "statut": "affaire"
    }
   },
@@ -78,7 +78,7 @@
    "meilleure": null
   }
  ],
- "total": 732.5,
+ "total": 847.5,
  "manquants": [
   "Ryzen 7 7800X3D",
   "Carte mère B650",
@@ -86,6 +86,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
+   "titre": "Kit Mémoire V-Color Manta XSky RGB DDR5-6000 RAM, CL30, EXPO - 32 Go Dual Kit, black",
+   "prix": 473.85,
+   "url": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
+   "lieu": "Caseking",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-12T21:58:10",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-white-triple-fan-gaming-edition-with-16gb-gddr6-3483871",
@@ -1080,18 +1092,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-13T01:55:54",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3295013099",
-   "titre": "Sapphire rx 9070 xt 16gb",
-   "prix": 750.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3295013099",
-   "lieu": "Oyonnax",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-12T12:41:07",
    "statut": "normal"
   }
  ]
