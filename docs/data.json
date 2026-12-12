@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-11 12:42",
- "nouvelles": 4,
+ "maj": "2026-12-12 06:20",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -18,18 +18,7 @@
    "type": "CPU",
    "prix_max": 280,
    "mediane": null,
-   "meilleure": {
-    "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
-    "titre": "[Via Scalapay] Processeur AMD Ryzen 7 7800X3D - 8 cœurs / 16 threads, 4.2 / 5.0 GHz, 96 Mo 3D V-Cache, socket AM5, sans ventirad",
-    "prix": 197.43,
-    "url": "https://www.dealabs.com/bons-plans/via-scalapay-processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-50-ghz-96-mo-3d-v-cache-socket-am5-sans-ventirad-3478572",
-    "lieu": "AliExpress",
-    "composant": "Ryzen 7 7800X3D",
-    "type": "CPU",
-    "vu_le": "2026-12-04T18:46:34",
-    "statut": "affaire"
-   }
+   "meilleure": null
   },
   {
    "nom": "Carte mère B650",
@@ -60,7 +49,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 620.0,
+   "mediane": 635.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3323566154",
@@ -89,13 +78,26 @@
    "meilleure": null
   }
  ],
- "total": 929.9300000000001,
+ "total": 732.5,
  "manquants": [
+  "Ryzen 7 7800X3D",
   "Carte mère B650",
   "SSD NVMe 2 To",
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-white-triple-fan-gaming-edition-with-16gb-gddr6-3483871",
+   "titre": "Carte Graphique XFX Swift AMD Radeon RX 9070XT White Triple Fan Gaming Edition with 16GB GDDR6",
+   "prix": 929.99,
+   "url": "https://www.dealabs.com/bons-plans/xfx-swift-amd-radeon-rx-9070xt-white-triple-fan-gaming-edition-with-16gb-gddr6-3483871?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=xfx-swift-amd-radeon-rx-9070xt-white-triple-fan-gaming-edition-with-16gb-gddr6-3483871",
+   "lieu": "Amazon.it",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-12T06:20:21",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/amazon-it-ram-ddr5-corsair-vengeance-rs-32-go-2-x-16-go-via-bon-de-reduction-de-10-a-cocher-3483575",
@@ -1091,42 +1093,6 @@
    "type": "GPU",
    "vu_le": "2026-11-12T12:41:07",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-geforce-rtx-5070-12go-pny-triple-fan-3452674",
-   "titre": "Carte Graphique GeForce RTX 5070 12Go PNY Triple Fan",
-   "prix": 661.99,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-geforce-rtx-5070-12go-pny-triple-fan-3452674",
-   "lieu": "Amazon",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-11-12T04:16:06",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3307312438",
-   "titre": "SAPPHIRE Nitro+ Radeon RX 9070 XT 16 Go – Excellent état",
-   "prix": 435.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3307312438",
-   "lieu": "Le Donzeil",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-11T23:08:18",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/ryzen-7-9800x3d-tray-via-offre-paypal-later-3452283",
-   "titre": "Processeur Ryzen 7 9800X3D (via paiment Paypal)",
-   "prix": 269.34,
-   "url": "https://www.dealabs.com/bons-plans/ryzen-7-9800x3d-tray-via-offre-paypal-later-3452283",
-   "lieu": "AliExpress",
-   "composant": "Ryzen 7 9800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-11T16:04:01",
-   "statut": "affaire"
   }
  ]
 }
