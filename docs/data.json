@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13 10:03",
+ "maj": "2026-12-14 02:15",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -1069,18 +1069,6 @@
    "type": "CPU",
    "vu_le": "2026-11-15T21:12:17",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/gigabyte-geforce-rtx-5070-windforce-12gb-oc-sff-3454670",
-   "titre": "Carte Graphique Gigabyte GeForce RTX 5070 Windforce 12gb OC SFF",
-   "prix": 899.99,
-   "url": "https://www.dealabs.com/bons-plans/gigabyte-geforce-rtx-5070-windforce-12gb-oc-sff-3454670",
-   "lieu": "JoyBuy",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-11-13T22:53:44",
-   "statut": "normal"
   }
  ]
 }
