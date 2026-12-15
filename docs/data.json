@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-14 17:09",
- "nouvelles": 0,
+ "maj": "2026-12-15 13:56",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -34,14 +34,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/lexar-thor-32-go-2-x-16-go-ddr5-6000-cl38-dimm-3480680",
-    "titre": "Kit Mémoire Lexar Thor - 32 Go (2 x 16 Go) DDR5-6000 CL38 DIMM (bixoto.com)",
-    "prix": 307.5,
-    "url": "https://www.dealabs.com/bons-plans/lexar-thor-32-go-2-x-16-go-ddr5-6000-cl38-dimm-3480680",
-    "lieu": "Neuf (promo)",
+    "ext_id": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
+    "titre": "Kit Mémoire V-Color Manta XSky RGB DDR5-6000 RAM, CL30, EXPO - 32 Go Dual Kit, black",
+    "prix": 473.85,
+    "url": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
+    "lieu": "Caseking",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-12-08T05:56:29",
+    "vu_le": "2026-12-12T21:58:10",
     "statut": "normal"
    }
   },
@@ -49,17 +49,17 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 610.0,
+   "mediane": 600.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3325819233",
-    "titre": "AMD RX 9070XT Nitro +",
-    "prix": 540.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3325819233",
-    "lieu": "Sail-les-Bains",
+    "ext_id": "3330001598",
+    "titre": "SAPPHIRE PURE Radeon RX 9070 XT OC – 16 GB",
+    "prix": 420.0,
+    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3330001598",
+    "lieu": "Journiac",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-12-08T17:24:17",
+    "vu_le": "2026-12-15T13:56:46",
     "statut": "affaire"
    }
   },
@@ -78,7 +78,7 @@
    "meilleure": null
   }
  ],
- "total": 847.5,
+ "total": 893.85,
  "manquants": [
   "Ryzen 7 7800X3D",
   "Carte mère B650",
@@ -86,6 +86,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "leboncoin",
+   "ext_id": "3330001598",
+   "titre": "SAPPHIRE PURE Radeon RX 9070 XT OC – 16 GB",
+   "prix": 420.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3330001598",
+   "lieu": "Journiac",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-15T13:56:46",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
