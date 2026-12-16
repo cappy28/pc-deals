@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15 13:56",
+ "maj": "2026-12-16 07:24",
  "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -86,6 +86,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-jusqua-52-ghz-socket-am5-sans-ventirad-3486624",
+   "titre": "Processeur AMD Ryzen 7 9800X3D - 8 cœurs / 16 threads, jusqu'à 5,2 GHz, socket AM5 (sans ventirad)",
+   "prix": 323.98,
+   "url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-jusqua-52-ghz-socket-am5-sans-ventirad-3486624?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-jusqua-52-ghz-socket-am5-sans-ventirad-3486624",
+   "lieu": "AliExpress",
+   "composant": "Ryzen 7 9800X3D",
+   "type": "CPU",
+   "vu_le": "2026-12-16T07:24:46",
+   "statut": "affaire"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3330001598",
@@ -1045,42 +1057,6 @@
    "type": "Carte mère",
    "vu_le": "2026-11-16T18:18:40",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/ryzen-7-7800x3d-cpu-amazon-3456633",
-   "titre": "Processeur AMD Ryzen 7 7800X3D",
-   "prix": 283.99,
-   "url": "https://www.dealabs.com/bons-plans/ryzen-7-7800x3d-cpu-amazon-3456633",
-   "lieu": "Amazon",
-   "composant": "Ryzen 7 7800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-16T01:11:56",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/adherents-fnac-pc-fixe-aorus-ryzen-7-9700x-rtx-5070-32-go-ram-ddr5-5600-ssd-1-to-wifi-7-windows-11-3456409",
-   "titre": "[Adhérents Fnac+] PC Fixe Aorus - Ryzen 7 9700X, RTX 5070, 32 Go RAM DDR5 5600, SSD 1 To, Wifi 7, Windows 11",
-   "prix": 1800.37,
-   "url": "https://www.dealabs.com/bons-plans/adherents-fnac-pc-fixe-aorus-ryzen-7-9700x-rtx-5070-32-go-ram-ddr5-5600-ssd-1-to-wifi-7-windows-11-3456409",
-   "lieu": "Fnac",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-11-15T21:12:17",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-47-ghz-52-ghz-turbo-boost-socket-am5-processeur-3456222",
-   "titre": "Processeur AMD Ryzen 7 9800X3D - 4,7 GHz (5,2 GHz Turbo Boost) socket AM5",
-   "prix": 359.0,
-   "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-47-ghz-52-ghz-turbo-boost-socket-am5-processeur-3456222",
-   "lieu": "Alternate",
-   "composant": "Ryzen 7 9800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-15T21:12:17",
-   "statut": "affaire"
   }
  ]
 }
