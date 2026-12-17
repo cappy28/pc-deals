@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-17 05:57",
- "nouvelles": 0,
+ "maj": "2026-12-17 12:31",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -34,14 +34,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
-    "titre": "Kit Mémoire V-Color Manta XSky RGB DDR5-6000 RAM, CL30, EXPO - 32 Go Dual Kit, black",
-    "prix": 473.85,
-    "url": "https://www.dealabs.com/bons-plans/v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=v-color-manta-xsky-rgb-ddr5-6000-ram-cl30-expo-32-gb-dual-kit-black-3484452",
-    "lieu": "Caseking",
+    "ext_id": "https://www.dealabs.com/bons-plans/ram-ddr5-32-go-2x16-6400mhz-cl36-3487851",
+    "titre": "Mémoire PC RAM 32 Go (2x16Go) AGI UD858 - DDR5, 6400Mhz, CL36 (Vendeur Tiers)",
+    "prix": 469.99,
+    "url": "https://www.dealabs.com/bons-plans/ram-ddr5-32-go-2x16-6400mhz-cl36-3487851?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ram-ddr5-32-go-2x16-6400mhz-cl36-3487851",
+    "lieu": "Amazon",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-12-12T21:58:10",
+    "vu_le": "2026-12-17T12:31:44",
     "statut": "normal"
    }
   },
@@ -78,7 +78,7 @@
    "meilleure": null
   }
  ],
- "total": 773.85,
+ "total": 769.99,
  "manquants": [
   "Ryzen 7 7800X3D",
   "Carte mère B650",
@@ -86,6 +86,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/ram-ddr5-32-go-2x16-6400mhz-cl36-3487851",
+   "titre": "Mémoire PC RAM 32 Go (2x16Go) AGI UD858 - DDR5, 6400Mhz, CL36 (Vendeur Tiers)",
+   "prix": 469.99,
+   "url": "https://www.dealabs.com/bons-plans/ram-ddr5-32-go-2x16-6400mhz-cl36-3487851?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ram-ddr5-32-go-2x16-6400mhz-cl36-3487851",
+   "lieu": "Amazon",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-17T12:31:44",
+   "statut": "normal"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3330849009",
@@ -1032,18 +1044,6 @@
    "composant": "Ryzen 5 7600",
    "type": "CPU",
    "vu_le": "2026-11-17T19:27:38",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3311089867",
-   "titre": "RX 9070 xt",
-   "prix": 750.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3311089867",
-   "lieu": "Reims",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-17T10:00:14",
    "statut": "normal"
   }
  ]
