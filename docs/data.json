@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-17 18:44",
- "nouvelles": 0,
+ "maj": "2026-12-17 22:52",
+ "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -86,6 +86,30 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329",
+   "titre": "Tablette Tactile 9,7\" Xiaomi Redmi Pad 2 Wi-Fi - 4 Go / 64 Go, WQHD+, Batterie 7600 mAh (Via 40€ sur la carte Carrefour)",
+   "prix": 159.99,
+   "url": "https://www.dealabs.com/bons-plans/tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329",
+   "lieu": "Carrefour",
+   "composant": "Ryzen 5 7600",
+   "type": "CPU",
+   "vu_le": "2026-12-17T22:52:00",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/kit-de-memoire-vive-patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-cl-30-intel-xmp-30-32-go-2x16go-argent-b-stock-a1-3488289",
+   "titre": "Kit de mémoire vive Patriot Viper MPower RGB XTREME 5 DDR5-6000, CL 30, Intel XMP 3.0 - 32 Go (2 x 16 Go), argent (B-stock A1)",
+   "prix": 472.86,
+   "url": "https://www.dealabs.com/bons-plans/kit-de-memoire-vive-patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-cl-30-intel-xmp-30-32-go-2x16go-argent-b-stock-a1-3488289?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=kit-de-memoire-vive-patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-cl-30-intel-xmp-30-32-go-2x16go-argent-b-stock-a1-3488289",
+   "lieu": "Caseking",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-17T22:52:00",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/ram-ddr5-32-go-2x16-6400mhz-cl36-3487851",
@@ -1020,30 +1044,6 @@
    "composant": "RTX 5070",
    "type": "GPU",
    "vu_le": "2026-11-18T02:12:41",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/intel-pro-7600p-256-go-ssd-nvme-m2-pcie-30-avec-lecture-jusqua-3-230-mos-reconditionne-3459304",
-   "titre": "Reconditionné : SSD Interne NVMe Intel Pro 7600p - 256 Go, M.2 PCIe 3.0 avec lecture jusqu'à 3 230 Mo/s",
-   "prix": 31.2,
-   "url": "https://www.dealabs.com/bons-plans/intel-pro-7600p-256-go-ssd-nvme-m2-pcie-30-avec-lecture-jusqua-3-230-mos-reconditionne-3459304",
-   "lieu": "AfBShop.fr",
-   "composant": "Ryzen 5 7600",
-   "type": "CPU",
-   "vu_le": "2026-11-17T19:27:38",
-   "statut": "suspect"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/tablette-97-xiaomi-redmi-pad-2-2k-120hz-snapdragon-6s-gen2-ram-4-go-64-go-7600mah-etui-de-protection-odr-de-30eur-vendeur-darty-3459110",
-   "titre": "Tablette 9.7\" Xiaomi Redmi Pad 2 - 2K 120Hz, Snapdragon 6s Gen2, RAM 4 Go, 64 Go, 7600mAh + Étui de protection (ODR de 30€ - Vendeur Darty)",
-   "prix": 159.99,
-   "url": "https://www.dealabs.com/bons-plans/tablette-97-xiaomi-redmi-pad-2-2k-120hz-snapdragon-6s-gen2-ram-4-go-64-go-7600mah-etui-de-protection-odr-de-30eur-vendeur-darty-3459110",
-   "lieu": "Cdiscount",
-   "composant": "Ryzen 5 7600",
-   "type": "CPU",
-   "vu_le": "2026-11-17T19:27:38",
    "statut": "normal"
   }
  ]
