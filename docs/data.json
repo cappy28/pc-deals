@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18 14:44",
+ "maj": "2026-12-18 19:40",
  "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -25,7 +25,18 @@
    "type": "Carte mère",
    "prix_max": 120,
    "mediane": null,
-   "meilleure": null
+   "meilleure": {
+    "source": "dealabs",
+    "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
+    "titre": "Carte mère Asus Tuf Gaming B650E-E WiFi AMD AM5",
+    "prix": 133.1,
+    "url": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
+    "lieu": "Amazon.de",
+    "composant": "Carte mère B650",
+    "type": "Carte mère",
+    "vu_le": "2026-12-18T19:40:25",
+    "statut": "normal"
+   }
   },
   {
    "nom": "DDR5 32 Go",
@@ -78,14 +89,25 @@
    "meilleure": null
   }
  ],
- "total": 744.0,
+ "total": 877.1,
  "manquants": [
   "Ryzen 7 7800X3D",
-  "Carte mère B650",
   "SSD NVMe 2 To",
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
+   "titre": "Carte mère Asus Tuf Gaming B650E-E WiFi AMD AM5",
+   "prix": 133.1,
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
+   "lieu": "Amazon.de",
+   "composant": "Carte mère B650",
+   "type": "Carte mère",
+   "vu_le": "2026-12-18T19:40:25",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579",
@@ -1032,30 +1054,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-20T00:26:04",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-nitro-amd-radeon-rx-9070-xt-gaming-oc-16gb-3460397",
-   "titre": "Carte Graphique Sapphire Nitro+ AMD Radeon RX 9070 XT Gaming OC 16 Go",
-   "prix": 1010.99,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-nitro-amd-radeon-rx-9070-xt-gaming-oc-16gb-3460397",
-   "lieu": "Amazon",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-18T18:52:30",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3312071929",
-   "titre": "Kit Évolution PC Gaming RTX 4070 Super + Boîtier/AIO et Casque",
-   "prix": 760.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3312071929",
-   "lieu": "Barentin",
-   "composant": "RTX 4070 Super",
-   "type": "GPU",
-   "vu_le": "2026-11-18T18:52:30",
    "statut": "normal"
   }
  ]
