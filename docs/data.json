@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17 22:52",
+ "maj": "2026-12-18 02:16",
  "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -86,6 +86,30 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432",
+   "titre": "Gigabyte Gaming A16 16\" 165Hz QHD, RTX 5070, Intel Ultra 9 185H",
+   "prix": 1487.95,
+   "url": "https://www.dealabs.com/bons-plans/gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gigabyte-gaming-a16-16-165hz-qhd-rtx-5070-intel-ultra-9-185h-3488432",
+   "lieu": "Topachat",
+   "composant": "RTX 5070",
+   "type": "GPU",
+   "vu_le": "2026-12-18T02:16:15",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/powercolor-rx-9070-xt-reaper-3488403",
+   "titre": "Carte Graphique Powercolor Reaper AMD Radeon RX 9070 XT 16 Go GDDR6 FSR 4",
+   "prix": 991.73,
+   "url": "https://www.dealabs.com/bons-plans/powercolor-rx-9070-xt-reaper-3488403?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=powercolor-rx-9070-xt-reaper-3488403",
+   "lieu": "PcComponentes",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-18T02:16:15",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/tablette-tactile-97-xiaomi-redmi-pad-2-wi-fi-4-go-ram-64-go-wqhd-batterie-7600-mah-via-40eur-cagnottes-sur-la-carte-carrefour-3488329",
@@ -1032,18 +1056,6 @@
    "composant": "Ryzen 5 7600",
    "type": "CPU",
    "vu_le": "2026-11-18T09:55:53",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/zotac-gaming-geforce-rtx-5070-3459411",
-   "titre": "Carte Graphique Zotac GeForce RTX 5070",
-   "prix": 879.99,
-   "url": "https://www.dealabs.com/bons-plans/zotac-gaming-geforce-rtx-5070-3459411",
-   "lieu": "JoyBuy",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-11-18T02:12:41",
    "statut": "normal"
   }
  ]
