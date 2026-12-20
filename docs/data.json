@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19 22:35",
+ "maj": "2026-12-20 01:32",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -60,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 600.0,
+   "mediane": 575.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3330849009",
@@ -1042,18 +1042,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-20T22:28:07",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3312946770",
-   "titre": "XFX RX 9070 XT White Magnetic Air 16 Go",
-   "prix": 730.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3312946770",
-   "lieu": "Saint-Denis",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-20T00:26:04",
    "statut": "normal"
   }
  ]
