@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-20 01:32",
- "nouvelles": 0,
+ "maj": "2026-12-20 06:56",
+ "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -60,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 575.0,
+   "mediane": 550.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3330849009",
@@ -96,6 +96,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "leboncoin",
+   "ext_id": "3332433520",
+   "titre": "ASUS PRIME RADEON RX 9070 XT 16Go",
+   "prix": 399.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3332433520",
+   "lieu": "Lugos",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-20T06:56:40",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
