@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21 07:03",
+ "maj": "2026-12-21 16:57",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -1019,18 +1019,6 @@
    "type": "GPU",
    "vu_le": "2026-11-21T18:54:04",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/vengeance-rgb-32go-2x16go-ddr5-6000mhz-blanc-3464024",
-   "titre": "Mémoire RAM Vengeance RGB, 32Go 2x16Go, DDR5, 6000Mhz, Blanc",
-   "prix": 499.99,
-   "url": "https://www.dealabs.com/bons-plans/vengeance-rgb-32go-2x16go-ddr5-6000mhz-blanc-3464024",
-   "lieu": "Grosbill",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-21T11:44:07",
-   "statut": "normal"
   }
  ]
 }
