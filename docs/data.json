@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-21 01:15",
- "nouvelles": 1,
+ "maj": "2026-12-21 07:03",
+ "nouvelles": 0,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -1030,30 +1030,6 @@
    "composant": "DDR5 32 Go",
    "type": "RAM",
    "vu_le": "2026-11-21T11:44:07",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl30-2x16-go-3464007",
-   "titre": "Kit mémoire Ram DDR5 Patriot 32 Go (2x16 Go) - 6000 CL30",
-   "prix": 519.0,
-   "url": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl30-2x16-go-3464007",
-   "lieu": "Alternate",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-21T03:44:15",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/besoin-davis-3463971",
-   "titre": "PC de bureau Blackpltinium - Ryzen 7 9800X3D, 32 Go Ram, 2 To, RX 9070 XT 16 Go",
-   "prix": 2599.99,
-   "url": "https://www.dealabs.com/bons-plans/besoin-davis-3463971",
-   "lieu": "Cybertek",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-21T03:44:15",
    "statut": "normal"
   }
  ]
