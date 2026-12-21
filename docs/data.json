@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-21 16:57",
- "nouvelles": 0,
+ "maj": "2026-12-21 23:54",
+ "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -60,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 550.0,
+   "mediane": 575.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3330849009",
@@ -86,16 +86,50 @@
    "type": "Alimentation",
    "prix_max": 90,
    "mediane": null,
-   "meilleure": null
+   "meilleure": {
+    "source": "dealabs",
+    "ext_id": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
+    "titre": "Alimentation PC MSI Mag A850GL PCIE5 - 850W, 80 Plus Gold, Entièrement Modulaire, PCIe 5.0, ATX 3.0",
+    "prix": 79.99,
+    "url": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
+    "lieu": "Outlet PC",
+    "composant": "Alim 850W Gold",
+    "type": "Alimentation",
+    "vu_le": "2026-12-21T23:54:45",
+    "statut": "affaire"
+   }
   }
  ],
- "total": 877.1,
+ "total": 957.09,
  "manquants": [
   "Ryzen 7 7800X3D",
-  "SSD NVMe 2 To",
-  "Alim 850W Gold"
+  "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
+   "titre": "Alimentation PC MSI Mag A850GL PCIE5 - 850W, 80 Plus Gold, Entièrement Modulaire, PCIe 5.0, ATX 3.0",
+   "prix": 79.99,
+   "url": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
+   "lieu": "Outlet PC",
+   "composant": "Alim 850W Gold",
+   "type": "Alimentation",
+   "vu_le": "2026-12-21T23:54:45",
+   "statut": "affaire"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780",
+   "titre": "Mémoire RAM GeIL Spear V 32 Go DDR5 - 6000 Mhz (2x 16 Go) CL36",
+   "prix": 444.0,
+   "url": "https://www.dealabs.com/bons-plans/ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780",
+   "lieu": "Alternate",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-21T23:54:45",
+   "statut": "normal"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3333017577",
@@ -994,30 +1028,6 @@
    "composant": "Alim 850W Gold",
    "type": "Alimentation",
    "vu_le": "2026-11-22T19:17:06",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/pccom-imperial-amd-ryzen-7-5700x-32-go-ssd-1-to-rtx-5070-windows-11-home-3464703",
-   "titre": "PCCom Imperial - AMD Ryzen 7 5700X, 32 Go de Ram, SSD 1 To, RTX 5070",
-   "prix": 1777.0,
-   "url": "https://www.dealabs.com/bons-plans/pccom-imperial-amd-ryzen-7-5700x-32-go-ssd-1-to-rtx-5070-windows-11-home-3464703",
-   "lieu": "PcComponentes",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-11-21T23:52:10",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3314370758",
-   "titre": "Sapphire nitro+ rx 9070 xt",
-   "prix": 320.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3314370758",
-   "lieu": "Aulnay-sous-Bois",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-11-21T18:54:04",
    "statut": "affaire"
   }
  ]
