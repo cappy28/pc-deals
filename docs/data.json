@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-21 23:54",
- "nouvelles": 2,
+ "maj": "2026-12-22 04:42",
+ "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -45,14 +45,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579",
-    "titre": "Mémoire PC RAM 32 Go (2x16Go) GeIL Spear V - DDR5, 6000Mhz, CL36, Intel XMP, AMD Expo",
+    "ext_id": "https://www.dealabs.com/bons-plans/ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780",
+    "titre": "Mémoire RAM GeIL Spear V 32 Go DDR5 - 6000 Mhz (2x 16 Go) CL36",
     "prix": 444.0,
-    "url": "https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579",
+    "url": "https://www.dealabs.com/bons-plans/ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780",
     "lieu": "Alternate",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-12-18T14:44:58",
+    "vu_le": "2026-12-21T23:54:45",
     "statut": "normal"
    }
   },
@@ -60,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 575.0,
+   "mediane": 550.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3330849009",
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "leboncoin",
+   "ext_id": "3331222753",
+   "titre": "J'échange une carte graphique rx 6950 xt + un rajout de de 200 euros ou 300 max contre rtx 4070 ti super ou 9070xt ou 7900xtx",
+   "prix": 500.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3331222753",
+   "lieu": "Toulon",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-22T04:42:48",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
