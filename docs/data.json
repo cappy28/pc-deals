@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22 19:08",
+ "maj": "2026-12-23 00:27",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -1041,18 +1041,6 @@
    "type": "RAM",
    "vu_le": "2026-11-23T19:38:26",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/alimentation-pc-modulaire-xpg-pymcore-sfx-850w-cybenetics-platinum-80-gold-atx-31-3465387",
-   "titre": "Alimentation PC modulaire XPG Pymcore SFX 850W Cybenetics Platinum, 80+ Gold, ATX 3.1",
-   "prix": 84.0,
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-modulaire-xpg-pymcore-sfx-850w-cybenetics-platinum-80-gold-atx-31-3465387",
-   "lieu": "JoyBuy",
-   "composant": "Alim 850W Gold",
-   "type": "Alimentation",
-   "vu_le": "2026-11-22T19:17:06",
-   "statut": "affaire"
   }
  ]
 }
