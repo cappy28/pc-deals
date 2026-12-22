@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22 04:42",
+ "maj": "2026-12-22 12:04",
  "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -27,15 +27,15 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
-    "titre": "Carte mère Asus Tuf Gaming B650E-E WiFi AMD AM5",
-    "prix": 133.1,
-    "url": "https://www.dealabs.com/bons-plans/carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-mere-asus-tuf-gaming-b650e-e-wifi-amd-am5-3488853",
-    "lieu": "Amazon.de",
+    "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
+    "titre": "Carte mère GIGABYTE B650E Eagle WIFI6E",
+    "prix": 117.32,
+    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
+    "lieu": "Amazon",
     "composant": "Carte mère B650",
     "type": "Carte mère",
-    "vu_le": "2026-12-18T19:40:25",
-    "statut": "normal"
+    "vu_le": "2026-12-22T12:04:34",
+    "statut": "affaire"
    }
   },
   {
@@ -100,12 +100,24 @@
    }
   }
  ],
- "total": 957.09,
+ "total": 941.31,
  "manquants": [
   "Ryzen 7 7800X3D",
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
+   "titre": "Carte mère GIGABYTE B650E Eagle WIFI6E",
+   "prix": 117.32,
+   "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
+   "lieu": "Amazon",
+   "composant": "Carte mère B650",
+   "type": "Carte mère",
+   "vu_le": "2026-12-22T12:04:34",
+   "statut": "affaire"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3331222753",
