@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-23 12:14",
- "nouvelles": 0,
+ "maj": "2026-12-23 19:05",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-carte-graphique-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-50-3491962",
+   "titre": "Carte graphique Carte Graphique Asus Radeon RX 9070 XT PRIME WHITE 16GB GDDR6 PCI Express 5.0",
+   "prix": 991.73,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-carte-graphique-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-50-3491962?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-graphique-carte-graphique-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-50-3491962",
+   "lieu": "PcComponentes",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-23T19:05:05",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
