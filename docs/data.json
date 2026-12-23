@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-23 19:05",
+ "maj": "2026-12-24 00:23",
  "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "leboncoin",
+   "ext_id": "3334130572",
+   "titre": "RAM DDR5 32Go 6000 Mhz CL30 - Kingston Fury Beast White EXPO",
+   "prix": 600.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3334130572",
+   "lieu": "Lille",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-24T00:23:52",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-carte-graphique-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-50-3491962",
@@ -1040,18 +1052,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-11-24T16:08:45",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/acer-aspire-go-16-ordinateur-portable-ag16-71p-intel-i9-13900h-260-ghz-32-go-ddr5-1-to-ssd-3466560",
-   "titre": "PC Portbale 16\" Acer Aspire Go 16 AG16-71P - i9-13900H, 32 Go DDR5, 1 To SSD, Windows 11",
-   "prix": 1066.99,
-   "url": "https://www.dealabs.com/bons-plans/acer-aspire-go-16-ordinateur-portable-ag16-71p-intel-i9-13900h-260-ghz-32-go-ddr5-1-to-ssd-3466560",
-   "lieu": "Acer",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-23T19:38:26",
    "statut": "normal"
   }
  ]
