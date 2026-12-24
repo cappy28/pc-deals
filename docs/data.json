@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-24 00:23",
+ "maj": "2026-12-24 04:36",
  "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -63,14 +63,14 @@
    "mediane": 550.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3330849009",
-    "titre": "ASUS Radeon RX 9070 XT TUF GAMING OC 16Go",
-    "prix": 300.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3330849009",
-    "lieu": "Perros-Guirec",
+    "ext_id": "3332433520",
+    "titre": "ASUS PRIME RADEON RX 9070 XT 16Go",
+    "prix": 399.0,
+    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3332433520",
+    "lieu": "Lugos",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-12-17T00:31:42",
+    "vu_le": "2026-12-20T06:56:40",
     "statut": "affaire"
    }
   },
@@ -100,12 +100,24 @@
    }
   }
  ],
- "total": 941.31,
+ "total": 1040.31,
  "manquants": [
   "Ryzen 7 7800X3D",
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-asus-prime-radeon-rx-9070-xt-16gb-gddr6-white-oc-edition-3492193",
+   "titre": "Carte Graphique ASUS Prime Radeon RX 9070 XT 16GB GDDR6 White OC Edition",
+   "prix": 991.73,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-asus-prime-radeon-rx-9070-xt-16gb-gddr6-white-oc-edition-3492193?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-graphique-asus-prime-radeon-rx-9070-xt-16gb-gddr6-white-oc-edition-3492193",
+   "lieu": "Amazon",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-24T04:36:11",
+   "statut": "normal"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3334130572",
