@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25 03:54",
+ "maj": "2026-12-25 10:57",
  "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759",
+   "titre": "Carte graphique XFX Radeon RX 9070 XT Swift - 16 Go",
+   "prix": 979.0,
+   "url": "https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759",
+   "lieu": "Alternate",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-25T10:57:58",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
@@ -1040,18 +1052,6 @@
    "composant": "DDR5 32 Go",
    "type": "RAM",
    "vu_le": "2026-11-25T20:07:39",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/alimentation-pc-corsair-rmx-series-rm850x-2024-850w-80-gold-modulaire-noir-3468553",
-   "titre": "Alimentation PC Corsair RMx Series RM850x (2024) - 850W, 80+ Gold, Modulaire, ATX 3.1 (Noir)",
-   "prix": 99.99,
-   "url": "https://www.dealabs.com/bons-plans/alimentation-pc-corsair-rmx-series-rm850x-2024-850w-80-gold-modulaire-noir-3468553",
-   "lieu": "Darty",
-   "composant": "Alim 850W Gold",
-   "type": "Alimentation",
-   "vu_le": "2026-11-25T09:59:03",
    "statut": "normal"
   }
  ]
