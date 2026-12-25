@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-25 18:10",
+ "maj": "2026-12-25 23:04",
  "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/pc-fixe-hp-omen-gt19-0027nf-ryzen-9-9900x3d-rtx-5080-16-go-ram-32-go-ddr5-ssd-1-to-b850-1000w-80-gold-tapis-de-souris-3493007",
+   "titre": "PC Fixe HP Omen GT19-0027nf - Ryzen 9 9900X3D, RTX 5080 16 Go, RAM 32 Go DDR5, SSD 1 To, B850, 1000W 80+ Gold + Tapis de souris",
+   "prix": 2253.57,
+   "url": "https://www.dealabs.com/bons-plans/pc-fixe-hp-omen-gt19-0027nf-ryzen-9-9900x3d-rtx-5080-16-go-ram-32-go-ddr5-ssd-1-to-b850-1000w-80-gold-tapis-de-souris-3493007?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=pc-fixe-hp-omen-gt19-0027nf-ryzen-9-9900x3d-rtx-5080-16-go-ram-32-go-ddr5-ssd-1-to-b850-1000w-80-gold-tapis-de-souris-3493007",
+   "lieu": "HP",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-25T23:04:55",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-5-7600x3d-3492918",
@@ -1053,18 +1065,6 @@
    "type": "CPU",
    "vu_le": "2026-11-26T03:23:24",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/vengeance-rgb-32go-2x16go-ddr5-6000mhz-blanc-cl36-3469253",
-   "titre": "Mémoire RAM Vengeance RGB - 32Go, 2x16Go, DDR5, 6000Mhz, Blanc, CL36",
-   "prix": 459.99,
-   "url": "https://www.dealabs.com/bons-plans/vengeance-rgb-32go-2x16go-ddr5-6000mhz-blanc-cl36-3469253",
-   "lieu": "Cybertek",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-25T20:07:39",
-   "statut": "normal"
   }
  ]
 }
