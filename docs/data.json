@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-24 23:33",
- "nouvelles": 0,
+ "maj": "2026-12-25 03:54",
+ "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
+   "titre": "Kit Mémoire RAM Lexar Thor Z OC DDR5 RAM 32 Go - 2x16 Go, UDIMM 6000MHz CL38",
+   "prix": 493.99,
+   "url": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
+   "lieu": "Amazon",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2026-12-25T03:54:48",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-asus-prime-radeon-rx-9070-xt-16gb-gddr6-white-oc-edition-3492193",
