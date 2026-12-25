@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-25 10:57",
+ "maj": "2026-12-25 18:10",
  "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -106,6 +106,18 @@
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-5-7600x3d-3492918",
+   "titre": "Processeur AMD Ryzen 5 7600X3D (vendeur tiers)",
+   "prix": 308.53,
+   "url": "https://www.dealabs.com/bons-plans/amd-ryzen-5-7600x3d-3492918?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=amd-ryzen-5-7600x3d-3492918",
+   "lieu": "Amazon.es",
+   "composant": "Ryzen 5 7600",
+   "type": "CPU",
+   "vu_le": "2026-12-25T18:10:26",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759",
