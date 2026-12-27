@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-27 18:51",
+ "maj": "2026-12-27 22:56",
  "nouvelles": 0,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -884,18 +884,6 @@
    "composant": "DDR5 32 Go",
    "type": "RAM",
    "vu_le": "2026-11-28T04:45:43",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/crucial-pro-ram-ddr5-64go-kit-2x32go-6400mhz-cl40-3473076",
-   "titre": "Kit Mémoire Crucial Pro RAM DDR5 - 64Go (2x32Go) 6400MHz CL40",
-   "prix": 890.9,
-   "url": "https://www.dealabs.com/bons-plans/crucial-pro-ram-ddr5-64go-kit-2x32go-6400mhz-cl40-3473076",
-   "lieu": "Amazon",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-27T22:54:18",
    "statut": "normal"
   }
  ]
