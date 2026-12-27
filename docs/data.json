@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27 05:43",
+ "maj": "2026-12-27 12:37",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -63,14 +63,14 @@
    "mediane": 540.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3332433520",
-    "titre": "ASUS PRIME RADEON RX 9070 XT 16Go",
-    "prix": 399.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3332433520",
-    "lieu": "Lugos",
+    "ext_id": "3331222753",
+    "titre": "J'échange une carte graphique rx 6950 xt + un rajout de de 200 euros ou 300 max contre rtx 4070 ti super ou 9070xt ou 7900xtx",
+    "prix": 500.0,
+    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3331222753",
+    "lieu": "Toulon",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-12-20T06:56:40",
+    "vu_le": "2026-12-22T04:42:48",
     "statut": "affaire"
    }
   },
@@ -100,7 +100,7 @@
    }
   }
  ],
- "total": 1040.31,
+ "total": 1141.31,
  "manquants": [
   "Ryzen 7 7800X3D",
   "SSD NVMe 2 To"
