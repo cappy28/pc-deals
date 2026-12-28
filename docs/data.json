@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-28 10:39",
+ "maj": "2026-12-28 21:39",
  "nouvelles": 1,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -27,14 +27,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
-    "titre": "Carte mère GIGABYTE B650E Eagle WIFI6E",
-    "prix": 117.32,
-    "url": "https://www.dealabs.com/bons-plans/carte-mere-gigabyte-b650e-eagle-wifi6e-3491016?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-mere-gigabyte-b650e-eagle-wifi6e-3491016",
+    "ext_id": "https://www.dealabs.com/bons-plans/gigabyte-b650m-s2h-carte-mere-3494302",
+    "titre": "Carte mère Gigabyte B650M S2H",
+    "prix": 86.64,
+    "url": "https://www.dealabs.com/bons-plans/gigabyte-b650m-s2h-carte-mere-3494302?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gigabyte-b650m-s2h-carte-mere-3494302",
     "lieu": "Amazon",
     "composant": "Carte mère B650",
     "type": "Carte mère",
-    "vu_le": "2026-12-22T12:04:34",
+    "vu_le": "2026-12-28T21:39:01",
     "statut": "affaire"
    }
   },
@@ -100,12 +100,24 @@
    }
   }
  ],
- "total": 1141.31,
+ "total": 1110.6299999999999,
  "manquants": [
   "Ryzen 7 7800X3D",
   "SSD NVMe 2 To"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/gigabyte-b650m-s2h-carte-mere-3494302",
+   "titre": "Carte mère Gigabyte B650M S2H",
+   "prix": 86.64,
+   "url": "https://www.dealabs.com/bons-plans/gigabyte-b650m-s2h-carte-mere-3494302?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=gigabyte-b650m-s2h-carte-mere-3494302",
+   "lieu": "Amazon",
+   "composant": "Carte mère B650",
+   "type": "Carte mère",
+   "vu_le": "2026-12-28T21:39:01",
+   "statut": "affaire"
+  },
   {
    "source": "leboncoin",
    "ext_id": "3302477474",
