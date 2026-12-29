@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-28 21:39",
- "nouvelles": 1,
+ "maj": "2026-12-29 04:30",
+ "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -45,14 +45,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780",
-    "titre": "Mémoire RAM GeIL Spear V 32 Go DDR5 - 6000 Mhz (2x 16 Go) CL36",
-    "prix": 444.0,
-    "url": "https://www.dealabs.com/bons-plans/ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=ram-geil-spear-v-32-go-ddr5-6000-2x-16-go-cl36-3490780",
-    "lieu": "Alternate",
+    "ext_id": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
+    "titre": "Kit Mémoire RAM Lexar Thor Z OC DDR5 RAM 32 Go - 2x16 Go, UDIMM 6000MHz CL38",
+    "prix": 493.99,
+    "url": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
+    "lieu": "Amazon",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-12-21T23:54:45",
+    "vu_le": "2026-12-25T03:54:48",
     "statut": "normal"
    }
   },
@@ -86,24 +86,14 @@
    "type": "Alimentation",
    "prix_max": 90,
    "mediane": null,
-   "meilleure": {
-    "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
-    "titre": "Alimentation PC MSI Mag A850GL PCIE5 - 850W, 80 Plus Gold, Entièrement Modulaire, PCIe 5.0, ATX 3.0",
-    "prix": 79.99,
-    "url": "https://www.dealabs.com/bons-plans/msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=msi-mag-a850gl-pcie5-alimentation-850w-80-plus-gold-entierement-modulaire-pcie-50-atx-30-3490798",
-    "lieu": "Outlet PC",
-    "composant": "Alim 850W Gold",
-    "type": "Alimentation",
-    "vu_le": "2026-12-21T23:54:45",
-    "statut": "affaire"
-   }
+   "meilleure": null
   }
  ],
- "total": 1110.6299999999999,
+ "total": 1080.63,
  "manquants": [
   "Ryzen 7 7800X3D",
-  "SSD NVMe 2 To"
+  "SSD NVMe 2 To",
+  "Alim 850W Gold"
  ],
  "offres": [
   {
@@ -849,54 +839,6 @@
    "type": "GPU",
    "vu_le": "2026-11-29T19:37:25",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
-   "titre": "Carte mère Asus TUF Gaming B650-PLUS AM5",
-   "prix": 105.89,
-   "url": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
-   "lieu": "Amazon.de",
-   "composant": "Carte mère B650",
-   "type": "Carte mère",
-   "vu_le": "2026-11-29T02:54:22",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/patriot-viper-venom-ddr5-32-go-2-x-16-go-6000-mts-3474147",
-   "titre": "Kit mémoire Ram DDR5 Patriot Viper Venom 32 Go (2 x 16 Go) - 6000 MT/s CL30 (vendeur tiers)",
-   "prix": 520.91,
-   "url": "https://www.dealabs.com/bons-plans/patriot-viper-venom-ddr5-32-go-2-x-16-go-6000-mts-3474147",
-   "lieu": "Amazon",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-29T02:54:22",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
-   "titre": "Ram Patriot 32 Go DDR5-6000 CL36 (2x 16 Go)",
-   "prix": 499.0,
-   "url": "https://www.dealabs.com/bons-plans/patriot-32-go-ddr5-6000-cl36-2x-16-go-3474123",
-   "lieu": "Alternate",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-29T02:54:22",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
-   "titre": "Carte Graphique Gigabyte GeForce RTX 5070 Windforce OC SFF 12G - 12 Go GDDR7",
-   "prix": 758.68,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-12-go-gddr7-3473795",
-   "lieu": "Icoza",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-11-28T21:46:29",
-   "statut": "normal"
   }
  ]
 }
