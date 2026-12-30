@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-29 20:41",
- "nouvelles": 0,
+ "maj": "2026-12-30 02:13",
+ "nouvelles": 1,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -96,6 +96,18 @@
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-radeon-rx-9070-xt-nitro-oc-16gb-gddr6-3495387",
+   "titre": "Carte Graphique Sapphire Radeon RX 9070 XT Nitro+ OC 16 Go GDDR6",
+   "prix": 1190.07,
+   "url": "https://www.dealabs.com/bons-plans/carte-graphique-sapphire-radeon-rx-9070-xt-nitro-oc-16gb-gddr6-3495387?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=carte-graphique-sapphire-radeon-rx-9070-xt-nitro-oc-16gb-gddr6-3495387",
+   "lieu": "PcComponentes",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2026-12-30T02:13:40",
+   "statut": "normal"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/gigabyte-b650m-s2h-carte-mere-3494302",
@@ -778,42 +790,6 @@
    "composant": "SSD NVMe 2 To",
    "type": "SSD",
    "vu_le": "2026-11-30T11:20:41",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
-   "titre": "Processeur AMD Ryzen 7 7800X3D",
-   "prix": 220.49,
-   "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
-   "lieu": "AliExpress",
-   "composant": "Ryzen 7 7800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-30T02:09:32",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-3474909",
-   "titre": "Processeur AMD Ryzen 7 9800X3D - Socket AM5, 8 cœurs Zen 5, 5.2 GHz, 120W TDP",
-   "prix": 308.85,
-   "url": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-3474909",
-   "lieu": "AliExpress",
-   "composant": "Ryzen 7 9800X3D",
-   "type": "CPU",
-   "vu_le": "2026-11-30T02:09:32",
-   "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/geil-spear-v-32-go-ddr5-6000-2x-16-go-memoire-vive-3474823",
-   "titre": "Mémoire vive GeIL Spear V 32 Go DDR5-6000 (2x 16 Go)",
-   "prix": 509.0,
-   "url": "https://www.dealabs.com/bons-plans/geil-spear-v-32-go-ddr5-6000-2x-16-go-memoire-vive-3474823",
-   "lieu": "Alternate",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-11-30T02:09:32",
    "statut": "normal"
   }
  ]
