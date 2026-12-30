@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-30 09:21",
+ "maj": "2026-12-30 17:25",
  "nouvelles": 0,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -778,18 +778,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-12-01T00:34:18",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
-   "titre": "SSD interne Samsung 990 EVO Plus - M.2 NVMe PCIe 4.0 x4 / 5.0 x2, 2To, jusqu’à 7250/6300 Mo/s",
-   "prix": 274.99,
-   "url": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3475138",
-   "lieu": "Cdiscount",
-   "composant": "SSD NVMe 2 To",
-   "type": "SSD",
-   "vu_le": "2026-11-30T11:20:41",
    "statut": "normal"
   }
  ]
