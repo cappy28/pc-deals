@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-31 11:23",
- "nouvelles": 1,
+ "maj": "2026-12-31 19:01",
+ "nouvelles": 2,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
@@ -18,7 +18,18 @@
    "type": "CPU",
    "prix_max": 280,
    "mediane": null,
-   "meilleure": null
+   "meilleure": {
+    "source": "dealabs",
+    "ext_id": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-a-5-ghz-96-mo-de-cache-l3-120-w-socket-am5-via-code-promo-3496345",
+    "titre": "Processeur AMD Ryzen 7 7800X3D – 8 cœurs / 16 threads, 4,2 à 5 GHz, 96 Mo de cache L3, 120 W, socket AM5 (via code promo)",
+    "prix": 216.17,
+    "url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-a-5-ghz-96-mo-de-cache-l3-120-w-socket-am5-via-code-promo-3496345?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-a-5-ghz-96-mo-de-cache-l3-120-w-socket-am5-via-code-promo-3496345",
+    "lieu": "AliExpress",
+    "composant": "Ryzen 7 7800X3D",
+    "type": "CPU",
+    "vu_le": "2026-12-31T19:01:18",
+    "statut": "affaire"
+   }
   },
   {
    "nom": "Carte mère B650",
@@ -60,7 +71,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 545.0,
+   "mediane": 550.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3204540866",
@@ -89,13 +100,36 @@
    "meilleure": null
   }
  ],
- "total": 1180.63,
+ "total": 1396.8,
  "manquants": [
-  "Ryzen 7 7800X3D",
   "SSD NVMe 2 To",
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/colorful-battle-ax-b650m-white-wifi-v15-m-atx-wifi-6-am5-ddr5-3496512",
+   "titre": "Carte mère COLORFUL BATTLE-AX B650M-WHITE WIFI V15 M-ATX WiFi 6 AM5 DDR5",
+   "prix": 89.99,
+   "url": "https://www.dealabs.com/bons-plans/colorful-battle-ax-b650m-white-wifi-v15-m-atx-wifi-6-am5-ddr5-3496512?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=colorful-battle-ax-b650m-white-wifi-v15-m-atx-wifi-6-am5-ddr5-3496512",
+   "lieu": "JoyBuy",
+   "composant": "Carte mère B650",
+   "type": "Carte mère",
+   "vu_le": "2026-12-31T19:01:18",
+   "statut": "affaire"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-a-5-ghz-96-mo-de-cache-l3-120-w-socket-am5-via-code-promo-3496345",
+   "titre": "Processeur AMD Ryzen 7 7800X3D – 8 cœurs / 16 threads, 4,2 à 5 GHz, 96 Mo de cache L3, 120 W, socket AM5 (via code promo)",
+   "prix": 216.17,
+   "url": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-a-5-ghz-96-mo-de-cache-l3-120-w-socket-am5-via-code-promo-3496345?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=processeur-amd-ryzen-7-7800x3d-8-coeurs-16-threads-42-a-5-ghz-96-mo-de-cache-l3-120-w-socket-am5-via-code-promo-3496345",
+   "lieu": "AliExpress",
+   "composant": "Ryzen 7 7800X3D",
+   "type": "CPU",
+   "vu_le": "2026-12-31T19:01:18",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-9800x3d-8-coeurs-16-threads-96-mo-3d-v-cache-2e-gen-socket-am5-version-tray-sans-ventirad-3496282",
@@ -719,42 +753,6 @@
    "type": "RAM",
    "vu_le": "2026-12-02T13:57:02",
    "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-9070xt-16gb-mercury-oc-rgb-black-3475955",
-   "titre": "Carte Graphique XFX Radeon 9070 XT 16 Go Mercury OC RGB Black (market2go.it)",
-   "prix": 898.64,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-xfx-9070xt-16gb-mercury-oc-rgb-black-3475955",
-   "lieu": "Neuf (promo)",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-12-01T15:48:57",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-asrock-rx9070-xt-16gb-challenger-3475938",
-   "titre": "Carte Graphique Asrock Radeon RX 9070 XT 16 Go Challenger (market2go.it)",
-   "prix": 871.26,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-asrock-rx9070-xt-16gb-challenger-3475938",
-   "lieu": "Neuf (promo)",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-12-01T15:48:57",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3321450665",
-   "titre": "AMD Radeon RX 9070 XT 16 Go Red Devil Spectral White",
-   "prix": 410.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3321450665",
-   "lieu": "Lavaveix-les-Mines",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-12-01T15:48:57",
-   "statut": "affaire"
   }
  ]
 }
