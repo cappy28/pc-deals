@@ -1,8 +1,8 @@
 {
- "maj": "2026-12-31 19:01",
- "nouvelles": 2,
+ "maj": "2027-01-01 00:49",
+ "nouvelles": 4,
  "erreurs": [
-  "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
+  "Leboncoin : bloqué/erreur sur 'rtx 5070' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
  ],
  "types": [
   "Alimentation",
@@ -56,14 +56,14 @@
    "mediane": null,
    "meilleure": {
     "source": "dealabs",
-    "ext_id": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
-    "titre": "Kit Mémoire RAM Lexar Thor Z OC DDR5 RAM 32 Go - 2x16 Go, UDIMM 6000MHz CL38",
-    "prix": 493.99,
-    "url": "https://www.dealabs.com/bons-plans/barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=barrette-ram-lexar-thor-z-oc-ddr5-ram-32gb-3492690",
-    "lieu": "Amazon",
+    "ext_id": "https://www.dealabs.com/bons-plans/juhor-ddr5-2x16go-6000mhz-cl38-avec-paypal-3496716",
+    "titre": "Kit Mémoire RAM Juhor DDR5 32 Go - 2x16Go 6000Mhz CL38 (Via Paypal)",
+    "prix": 380.75,
+    "url": "https://www.dealabs.com/bons-plans/juhor-ddr5-2x16go-6000mhz-cl38-avec-paypal-3496716?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=juhor-ddr5-2x16go-6000mhz-cl38-avec-paypal-3496716",
+    "lieu": "AliExpress",
     "composant": "DDR5 32 Go",
     "type": "RAM",
-    "vu_le": "2026-12-25T03:54:48",
+    "vu_le": "2027-01-01T00:49:48",
     "statut": "normal"
    }
   },
@@ -71,18 +71,18 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 550.0,
+   "mediane": 545.0,
    "meilleure": {
     "source": "leboncoin",
-    "ext_id": "3204540866",
-    "titre": "Carte graphique amd Radeon RX9070XT 16gb",
-    "prix": 600.0,
-    "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3204540866",
-    "lieu": "Garges-lès-Gonesse",
+    "ext_id": "3338103791",
+    "titre": "PC Gaming AM5 – B650 / AIO 360 / RX 9070 XT Gaming OC en option",
+    "prix": 419.0,
+    "url": "https://www.leboncoin.fr/ad/ordinateurs/3338103791",
+    "lieu": "Neuilly-l'Hôpital",
     "composant": "RX 9070 XT",
     "type": "GPU",
-    "vu_le": "2026-12-27T00:30:27",
-    "statut": "normal"
+    "vu_le": "2027-01-01T00:49:48",
+    "statut": "affaire"
    }
   },
   {
@@ -100,12 +100,60 @@
    "meilleure": null
   }
  ],
- "total": 1396.8,
+ "total": 1102.56,
  "manquants": [
   "SSD NVMe 2 To",
   "Alim 850W Gold"
  ],
  "offres": [
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/juhor-ddr5-2x16go-6000mhz-cl38-avec-paypal-3496716",
+   "titre": "Kit Mémoire RAM Juhor DDR5 32 Go - 2x16Go 6000Mhz CL38 (Via Paypal)",
+   "prix": 380.75,
+   "url": "https://www.dealabs.com/bons-plans/juhor-ddr5-2x16go-6000mhz-cl38-avec-paypal-3496716?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=juhor-ddr5-2x16go-6000mhz-cl38-avec-paypal-3496716",
+   "lieu": "AliExpress",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2027-01-01T00:49:48",
+   "statut": "normal"
+  },
+  {
+   "source": "dealabs",
+   "ext_id": "https://www.dealabs.com/bons-plans/memoire-ram-crucial-ct32g64c52cu5-32gb-1x32gb-ddr5-6400mhz-cl52-dimm-noir-3496663",
+   "titre": "Mémoire RAM Crucial CT32G64C52CU5 - 32 Go, DDR5, 6400MHz CL52 DIMM, Noir",
+   "prix": 589.0,
+   "url": "https://www.dealabs.com/bons-plans/memoire-ram-crucial-ct32g64c52cu5-32gb-1x32gb-ddr5-6400mhz-cl52-dimm-noir-3496663?utm_source=rss&utm_medium=rss&utm_campaign=group-informatique&utm_content=memoire-ram-crucial-ct32g64c52cu5-32gb-1x32gb-ddr5-6400mhz-cl52-dimm-noir-3496663",
+   "lieu": "PcComponentes",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2027-01-01T00:49:48",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3338402323",
+   "titre": "Textorm 32Go (2x16Go) DDR5 5600MHz CL46",
+   "prix": 399.0,
+   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3338402323",
+   "lieu": "Meaux",
+   "composant": "DDR5 32 Go",
+   "type": "RAM",
+   "vu_le": "2027-01-01T00:49:48",
+   "statut": "normal"
+  },
+  {
+   "source": "leboncoin",
+   "ext_id": "3338103791",
+   "titre": "PC Gaming AM5 – B650 / AIO 360 / RX 9070 XT Gaming OC en option",
+   "prix": 419.0,
+   "url": "https://www.leboncoin.fr/ad/ordinateurs/3338103791",
+   "lieu": "Neuilly-l'Hôpital",
+   "composant": "RX 9070 XT",
+   "type": "GPU",
+   "vu_le": "2027-01-01T00:49:48",
+   "statut": "affaire"
+  },
   {
    "source": "dealabs",
    "ext_id": "https://www.dealabs.com/bons-plans/colorful-battle-ax-b650m-white-wifi-v15-m-atx-wifi-6-am5-ddr5-3496512",
