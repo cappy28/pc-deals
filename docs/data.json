@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30 23:19",
+ "maj": "2026-12-31 03:56",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -60,7 +60,7 @@
    "nom": "RX 9070 XT",
    "type": "GPU",
    "prix_max": 550,
-   "mediane": 550.0,
+   "mediane": 545.0,
    "meilleure": {
     "source": "leboncoin",
     "ext_id": "3204540866",
@@ -743,42 +743,6 @@
    "type": "GPU",
    "vu_le": "2026-12-01T15:48:57",
    "statut": "affaire"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/gskill-trident-z5-neo-rgb-32-go-ddr5-6000-2x-16-go-memoire-vive-3475599",
-   "titre": "Kit de Ram G.Skill Trident Z5 NEO RGB 32 Go DDR5-6000 - 2x 16 Go",
-   "prix": 599.0,
-   "url": "https://www.dealabs.com/bons-plans/gskill-trident-z5-neo-rgb-32-go-ddr5-6000-2x-16-go-memoire-vive-3475599",
-   "lieu": "Alternate",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-12-01T00:34:18",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
-   "titre": "Carte graphique MSI Nvidia GeForce RTX 5070",
-   "prix": 899.99,
-   "url": "https://www.dealabs.com/bons-plans/carte-graphique-msi-nvidia-geforce-rtx-5070-3475397",
-   "lieu": "Fnac",
-   "composant": "RTX 5070",
-   "type": "GPU",
-   "vu_le": "2026-12-01T00:34:18",
-   "statut": "normal"
-  },
-  {
-   "source": "leboncoin",
-   "ext_id": "3320734131",
-   "titre": "Carte graphique Asus Radeon RX 9070 XT",
-   "prix": 770.0,
-   "url": "https://www.leboncoin.fr/ad/accessoires_informatique/3320734131",
-   "lieu": "Courbevoie",
-   "composant": "RX 9070 XT",
-   "type": "GPU",
-   "vu_le": "2026-12-01T00:34:18",
-   "statut": "normal"
   }
  ]
 }
