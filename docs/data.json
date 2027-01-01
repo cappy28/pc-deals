@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01 06:45",
+ "maj": "2027-01-01 15:39",
  "nouvelles": 0,
  "erreurs": [
   "Leboncoin : bloqué/erreur sur 'rx 9070 xt' : Access blocked by Datadome: your activity was flagged as suspicious. Please avoid sending excessive requests."
@@ -788,18 +788,6 @@
    "composant": "RX 9070 XT",
    "type": "GPU",
    "vu_le": "2026-12-03T16:45:24",
-   "statut": "normal"
-  },
-  {
-   "source": "dealabs",
-   "ext_id": "https://www.dealabs.com/bons-plans/ram-ddr5-32go-3476934",
-   "titre": "Kit de Ram AGI Storage UD858, RGB DDR5 UDIMM 6400MHz Black for Intel XMP AMD Expo - 32 Go (Vendeur tiers)",
-   "prix": 523.19,
-   "url": "https://www.dealabs.com/bons-plans/ram-ddr5-32go-3476934",
-   "lieu": "Amazon",
-   "composant": "DDR5 32 Go",
-   "type": "RAM",
-   "vu_le": "2026-12-02T13:57:02",
    "statut": "normal"
   }
  ]
